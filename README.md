@@ -1,1 +1,1 @@
-# Tewahedo
+# Tech
